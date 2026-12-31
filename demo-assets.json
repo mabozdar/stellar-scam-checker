@@ -1,0 +1,135 @@
+{
+  "network": "testnet",
+  "createdAt": "2026-12-31T12:36:08.698Z",
+  "suspicious": {
+    "asset": "USDC:GD3Y7TKWICNREFMFXFJUZWJANDXDUWDZO24T6B2DO4EWF4XNY3JOKHCV",
+    "issuer": "GD3Y7TKWICNREFMFXFJUZWJANDXDUWDZO24T6B2DO4EWF4XNY3JOKHCV",
+    "holder": "GB7U2RKHLEF5P2EKKAPW7YHWAB3PIRW2IKULXQOSIMPPN6L2J75ZA7P4",
+    "note": "Fake USDC lookalike. Clawback and revocable enabled, single master key, one holder with all supply, no home domain, no market."
+  },
+  "clean": {
+    "asset": "MABSAFE:GAAD2SMYGHYERR3ICKZ5BW67K4IFHYHNC456WFGBY3WWZVNUVSPLQ3XM",
+    "issuer": "GAAD2SMYGHYERR3ICKZ5BW67K4IFHYHNC456WFGBY3WWZVNUVSPLQ3XM",
+    "holders": [
+      "GCN5OD5AKEAEUZBBVOKX7QVP4WDEKU4ILOYIHM7G522F72UP66273TOC",
+      "GAS2H5FAI7UNDR5D5OHMVRRJN7MPHZT76XP2JNBZDSJV7GAI2DWSWUUJ",
+      "GCNCEJSSC55CRX6HGDH4SHCB52ST26KIPTVZZ7KFJQVKZAJJVTUN6I4Z"
+    ],
+    "note": "MABSAFE demo asset. Supply split across 3 holders, XLM order book on both sides, flags immutable, issuer master key weight set to 0."
+  },
+  "transactions": [
+    {
+      "step": "Friendbot fund suspicious issuer",
+      "account": "GD3Y7TKWICNREFMFXFJUZWJANDXDUWDZO24T6B2DO4EWF4XNY3JOKHCV",
+      "hash": "090960f0b0ba1f3e44abfe4413ff95092f73d13f1fd59374ab3c658ea4dd0279"
+    },
+    {
+      "step": "Friendbot fund suspicious holder",
+      "account": "GB7U2RKHLEF5P2EKKAPW7YHWAB3PIRW2IKULXQOSIMPPN6L2J75ZA7P4",
+      "hash": "f61fe176fb1f6dbf6028710a8faad009626c8c24d38f2d8b457b45c9349d0966"
+    },
+    {
+      "step": "Friendbot fund clean issuer",
+      "account": "GAAD2SMYGHYERR3ICKZ5BW67K4IFHYHNC456WFGBY3WWZVNUVSPLQ3XM",
+      "hash": "691499cd016cba48bb804458dd6754e34c21e461811f990d2ef92c40196cdd3c"
+    },
+    {
+      "step": "Friendbot fund clean holder 1",
+      "account": "GCN5OD5AKEAEUZBBVOKX7QVP4WDEKU4ILOYIHM7G522F72UP66273TOC",
+      "hash": "f3bdfe32f3978b3e76ebb8b3ba6c1a2aa2f16cc8efc4905186dea39327116cfc"
+    },
+    {
+      "step": "Friendbot fund clean holder 2",
+      "account": "GAS2H5FAI7UNDR5D5OHMVRRJN7MPHZT76XP2JNBZDSJV7GAI2DWSWUUJ",
+      "hash": "d3474d2a30a20c510ca9398ceb77d85a916895f29bd7c3ef1ef0a340b4adf8fd"
+    },
+    {
+      "step": "Friendbot fund clean holder 3",
+      "account": "GCNCEJSSC55CRX6HGDH4SHCB52ST26KIPTVZZ7KFJQVKZAJJVTUN6I4Z",
+      "hash": "7279f012d9f9e4423fd78fa9852f5a979874052126ed6da111d65496b13e8bbb"
+    },
+    {
+      "step": "suspicious issuer enables clawback + revocable",
+      "account": "GD3Y7TKWICNREFMFXFJUZWJANDXDUWDZO24T6B2DO4EWF4XNY3JOKHCV",
+      "hash": "9c0191b9aa6fe770dfe31be17dbbda8b01783fca50bb4ab3bac58e2dc806ec2e",
+      "ledger": 6539369
+    },
+    {
+      "step": "suspicious holder opens USDC trustline",
+      "account": "GB7U2RKHLEF5P2EKKAPW7YHWAB3PIRW2IKULXQOSIMPPN6L2J75ZA7P4",
+      "hash": "923b4b89b9b0f8cbf9e26dea3d5e222eb7a885ff2b8258202e1e113272b057d5",
+      "ledger": 6539370
+    },
+    {
+      "step": "suspicious issuer mints 1,000,000 fake USDC",
+      "account": "GD3Y7TKWICNREFMFXFJUZWJANDXDUWDZO24T6B2DO4EWF4XNY3JOKHCV",
+      "hash": "da8a960c31610d6324ac80b93d2542c78a32acfa5b38a78522c3b43c0c3f9a5f",
+      "ledger": 6539371
+    },
+    {
+      "step": "clean holder 1 opens MABSAFE trustline",
+      "account": "GCN5OD5AKEAEUZBBVOKX7QVP4WDEKU4ILOYIHM7G522F72UP66273TOC",
+      "hash": "59bda0ca483858799ecbc5b4b9789680843e9eaa13e594357fc4430737f75ae9",
+      "ledger": 6539372
+    },
+    {
+      "step": "clean issuer sends 4000 MABSAFE to holder 1",
+      "account": "GAAD2SMYGHYERR3ICKZ5BW67K4IFHYHNC456WFGBY3WWZVNUVSPLQ3XM",
+      "hash": "3ccd5e19539cf33711c7390e04ed74cee86d509c939d2f07b28bbe54524de5eb",
+      "ledger": 6539373
+    },
+    {
+      "step": "clean holder 2 opens MABSAFE trustline",
+      "account": "GAS2H5FAI7UNDR5D5OHMVRRJN7MPHZT76XP2JNBZDSJV7GAI2DWSWUUJ",
+      "hash": "af85815214f052e83bca8be90a039a1bd5b77bf9d6164911cf2c6ae59417a9ec",
+      "ledger": 6539374
+    },
+    {
+      "step": "clean issuer sends 3500 MABSAFE to holder 2",
+      "account": "GAAD2SMYGHYERR3ICKZ5BW67K4IFHYHNC456WFGBY3WWZVNUVSPLQ3XM",
+      "hash": "13d552f56c41919be624bf2aeb558412051587749c6f972d5f722dd698c2221e",
+      "ledger": 6539375
+    },
+    {
+      "step": "clean holder 3 opens MABSAFE trustline",
+      "account": "GCNCEJSSC55CRX6HGDH4SHCB52ST26KIPTVZZ7KFJQVKZAJJVTUN6I4Z",
+      "hash": "9639c843ed5a6a1dd2ad12e14c1521dcfcc5f0f21d63f751e191555402f1536d",
+      "ledger": 6539376
+    },
+    {
+      "step": "clean issuer sends 2500 MABSAFE to holder 3",
+      "account": "GAAD2SMYGHYERR3ICKZ5BW67K4IFHYHNC456WFGBY3WWZVNUVSPLQ3XM",
+      "hash": "524c3153048e30f3207bad5a2a92d23099af41bcb0e26e3bc3af67ba9348f27e",
+      "ledger": 6539377
+    },
+    {
+      "step": "clean holder 1 places sell offer 500 MABSAFE at 0.1 XLM",
+      "account": "GCN5OD5AKEAEUZBBVOKX7QVP4WDEKU4ILOYIHM7G522F72UP66273TOC",
+      "hash": "f7be3b2055f07a692f9147cb8e1cdee426ee6429ff7f080cb6339d91f966fbfe",
+      "ledger": 6539378
+    },
+    {
+      "step": "clean holder 2 places buy offer for 300 MABSAFE at 0.08 XLM",
+      "account": "GAS2H5FAI7UNDR5D5OHMVRRJN7MPHZT76XP2JNBZDSJV7GAI2DWSWUUJ",
+      "hash": "f7b7e17cd2460d12eadc1782199c80cb3169206feaab5d07d9ea0f42083fe634",
+      "ledger": 6539379
+    },
+    {
+      "step": "clean issuer sets flags immutable",
+      "account": "GAAD2SMYGHYERR3ICKZ5BW67K4IFHYHNC456WFGBY3WWZVNUVSPLQ3XM",
+      "hash": "cc2b4d3c4ef3c10eca818339eea1a25420b4b52041f4a9699833f301c717397d",
+      "ledger": 6539380
+    },
+    {
+      "step": "clean issuer locks account (master weight 0)",
+      "account": "GAAD2SMYGHYERR3ICKZ5BW67K4IFHYHNC456WFGBY3WWZVNUVSPLQ3XM",
+      "hash": "5acb44b162e6d74b7f168bd3c9142ecc0d754140a171dc56f91c64cf2f9c7414",
+      "ledger": 6539381
+    }
+  ],
+  "registry": {
+    "contract_id": "CDMRDHSSINLYL7MAGFUT47OKOS74IRETI7UOYGYKKEKYQGJYHH5T62ZI",
+    "network": "testnet",
+    "wasm_sha256": "c47b4988d5d4c8c848dcbc8e59ed57cf46d0b3270181ad65f7cb6bf0aa747113"
+  }
+}

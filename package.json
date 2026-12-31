@@ -1,0 +1,17 @@
+{
+  "name": "stellar-scam-checker",
+  "version": "1.0.0",
+  "description": "Stellar Asset Scam Checker by Crypto Man MAB - Low / Medium / High scam-risk verdicts for Stellar assets",
+  "type": "module",
+  "author": "Crypto Man MAB",
+  "license": "MIT",
+  "scripts": {
+    "demo": "python3 -m http.server 8080",
+    "mcp": "node mcp-server.js",
+    "check": "node cli.js",
+    "setup:testnet": "node scripts/setup-testnet.mjs"
+  },
+  "devDependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  }
+}

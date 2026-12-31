@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stellar Asset Scam Checker | Crypto Man MAB</title>
+  <meta name="description" content="Check any Stellar asset for scam risk. Low, Medium or High verdict with plain-English reasons, straight from the Stellar network." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="40" height="40"><path d="M32 4 8 14v16c0 14 10 25 24 30 14-5 24-16 24-30V14L32 4z" fill="none" stroke="#f5c451" stroke-width="4"/><path d="M20 34l8 8 16-18" fill="none" stroke="#3ddc97" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div>
+        <h1>Stellar Asset Scam Checker</h1>
+        <p class="by">by <strong>Crypto Man MAB</strong></p>
+      </div>
+    </div>
+    <div class="net" role="group" aria-label="Network">
+      <button type="button" class="net-btn active" data-net="mainnet">Mainnet</button>
+      <button type="button" class="net-btn" data-net="testnet">Testnet</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="card search">
+      <label for="q">Stellar asset</label>
+      <form id="form" autocomplete="off">
+        <input id="q" name="q" placeholder="USDC:GA5Z...KZVN  or just  USDC" spellcheck="false" />
+        <button type="submit" id="go">Check</button>
+      </form>
+      <p class="hint">Paste <code>CODE:ISSUER</code>, or type only a code to see every issuer using it.</p>
+      <div class="examples">
+        <span>Try:</span>
+        <button type="button" class="chip" data-fill="USDC:GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN" data-net="mainnet">Official USDC</button>
+        <button type="button" class="chip" data-fill="USDC" data-net="mainnet">All "USDC" issuers</button>
+        <button type="button" class="chip" data-fill="demo-bad" data-net="testnet">Testnet fake USDC</button>
+        <button type="button" class="chip" data-fill="demo-good" data-net="testnet">Testnet clean asset</button>
+      </div>
+    </section>
+
+    <section id="status" class="status" hidden></section>
+    <section id="candidates" class="card" hidden></section>
+    <section id="result" class="card result" hidden></section>
+
+    <section class="card how">
+      <h2>What we check</h2>
+      <ul>
+        <li>Lookalike codes of well-known assets (USDC, EURC, XLM...) from a different issuer</li>
+        <li>Issuer account age and whether the issuer is locked</li>
+        <li>Clawback, freeze (revocable) and authorization flags</li>
+        <li>Home domain and whether its <code>stellar.toml</code> lists this asset</li>
+        <li>Number of holders and supply concentration</li>
+        <li>Liquidity against XLM and USDC (order book and liquidity pools)</li>
+      </ul>
+      <p class="disc">Heuristic signals from public Stellar Horizon data. Not financial advice.</p>
+    </section>
+  </main>
+
+  <footer>
+    Built by <strong>Crypto Man MAB</strong> for Stellar Hacks: Full Orbit ·
+    <a id="repo" href="https://github.com/mabozdar/stellar-scam-checker" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
